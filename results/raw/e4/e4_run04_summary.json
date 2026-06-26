@@ -1,0 +1,344 @@
+{
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {
+            "New Products": {
+                "name": "New Products",
+                "path": "::New Products",
+                "id": "6449fde3cd2a98b5fd2e3a789dcb9c50",
+                "groups": {},
+                "checks": {
+                        "new products 200": {
+                            "id": "efb8643fb93803b3ce996cf0f8575bd0",
+                            "passes": 72,
+                            "fails": 4,
+                            "name": "new products 200",
+                            "path": "::New Products::new products 200"
+                        }
+                    }
+            },
+            "Home": {
+                "groups": {},
+                "checks": {
+                        "home 200": {
+                            "name": "home 200",
+                            "path": "::Home::home 200",
+                            "id": "62e5ad4408864e0fc4f4832069d00210",
+                            "passes": 144,
+                            "fails": 16
+                        }
+                    },
+                "name": "Home",
+                "path": "::Home",
+                "id": "edde45573c2061c52a21b7913e0a54fa"
+            },
+            "Buy Confirm": {
+                "name": "Buy Confirm",
+                "path": "::Buy Confirm",
+                "id": "010df7b2c3e179ed00fd4f3d0a5fa5ec",
+                "groups": {},
+                "checks": {
+                        "cart 200": {
+                            "name": "cart 200",
+                            "path": "::Buy Confirm::cart 200",
+                            "id": "293b7ed990ed176e6bc80f5aa7d9bf4c",
+                            "passes": 99,
+                            "fails": 11
+                        },
+                        "buy request 200": {
+                            "path": "::Buy Confirm::buy request 200",
+                            "id": "2fa474faf164c6a3fbfd486f0703b05b",
+                            "passes": 99,
+                            "fails": 0,
+                            "name": "buy request 200"
+                        },
+                        "buy confirm ok": {
+                            "name": "buy confirm ok",
+                            "path": "::Buy Confirm::buy confirm ok",
+                            "id": "ac5e55d80fe0047e4f0401845be64aeb",
+                            "passes": 0,
+                            "fails": 99
+                        }
+                    }
+            },
+            "Shopping Cart": {
+                "path": "::Shopping Cart",
+                "id": "e64e435202b72fde75d4c8112c7f6209",
+                "groups": {},
+                "checks": {
+                        "cart 200": {
+                            "name": "cart 200",
+                            "path": "::Shopping Cart::cart 200",
+                            "id": "c674512f7509cbd4d6a28c5390b5355a",
+                            "passes": 185,
+                            "fails": 5
+                        }
+                    },
+                "name": "Shopping Cart"
+            },
+            "Buy Request": {
+                "name": "Buy Request",
+                "path": "::Buy Request",
+                "id": "ce211d2a30bf502600d72c48200ef188",
+                "groups": {},
+                "checks": {
+                        "cart 200": {
+                            "name": "cart 200",
+                            "path": "::Buy Request::cart 200",
+                            "id": "fdcdf9ccffb10687121b46975fcc590d",
+                            "passes": 145,
+                            "fails": 22
+                        },
+                        "buy request 200": {
+                            "path": "::Buy Request::buy request 200",
+                            "id": "0a7f06367a13670e99a4c6911be5a201",
+                            "passes": 145,
+                            "fails": 0,
+                            "name": "buy request 200"
+                        }
+                    }
+            },
+            "Search": {
+                "name": "Search",
+                "path": "::Search",
+                "id": "edcabc4ce47ea1c9c1f881542017ad22",
+                "groups": {},
+                "checks": {
+                        "search 200": {
+                            "name": "search 200",
+                            "path": "::Search::search 200",
+                            "id": "7fe1d035e724e81480357b02d87b9485",
+                            "passes": 67,
+                            "fails": 6
+                        }
+                    }
+            },
+            "Product Detail": {
+                "name": "Product Detail",
+                "path": "::Product Detail",
+                "id": "7725bff32fd926836c4e1f0a5c78ac1c",
+                "groups": {},
+                "checks": {
+                        "product detail 200": {
+                            "name": "product detail 200",
+                            "path": "::Product Detail::product detail 200",
+                            "id": "5c7f689765f09285f3144fe280d7531a",
+                            "passes": 117,
+                            "fails": 10
+                        }
+                    }
+            },
+            "Best Sellers": {
+                "name": "Best Sellers",
+                "path": "::Best Sellers",
+                "id": "530c4f643f91eda06bf67d220b90183e",
+                "groups": {},
+                "checks": {
+                        "best sellers 200": {
+                            "path": "::Best Sellers::best sellers 200",
+                            "id": "0560877163eaa5b24a26ffd892398237",
+                            "passes": 53,
+                            "fails": 9,
+                            "name": "best sellers 200"
+                        }
+                    }
+            }
+        },
+        "checks": {}
+    },
+    "metrics": {
+        "latency_home": {
+            "p(90)": 6033.844624399659,
+            "p(95)": 60000.586589399994,
+            "avg": 6003.95520351875,
+            "min": 1.887094,
+            "med": 2.7955825,
+            "max": 60000.990639
+        },
+        "http_req_tls_handshaking": {
+            "avg": 0,
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "latency_new_products": {
+            "max": 60000.871792,
+            "p(90)": 24.5601315,
+            "p(95)": 15364.1875165,
+            "avg": 3172.4860813947366,
+            "min": 3.834577,
+            "med": 6.217944
+        },
+        "group_duration": {
+            "avg": 11325.891004631087,
+            "min": 1.894706,
+            "med": 9.521454,
+            "max": 60119.237747,
+            "p(90)": 60011.3174334,
+            "p(95)": 60016.6135604
+        },
+        "iteration_duration": {
+            "max": 85860.992966,
+            "p(90)": 64404.110431,
+            "p(95)": 68296.735786,
+            "avg": 17935.56617734028,
+            "min": 502.513034,
+            "med": 6375.2055
+        },
+        "http_req_blocked": {
+            "p(90)": 0.2266742,
+            "p(95)": 0.30708429999999964,
+            "avg": 0.14252816819571884,
+            "min": 0.001911,
+            "med": 0.1579795,
+            "max": 2.244972
+        },
+        "data_sent": {
+            "count": 175686,
+            "rate": 420.09957251186654
+        },
+        "errors": {
+            "passes": 182,
+            "fails": 1126,
+            "thresholds": {
+                "rate<0.1": true
+            },
+            "value": 0.13914373088685014
+        },
+        "http_reqs": {
+            "count": 1308,
+            "rate": 3.127683713247051
+        },
+        "http_req_failed": {
+            "passes": 182,
+            "fails": 1126,
+            "value": 0.13914373088685014
+        },
+        "latency_buy_request": {
+            "med": 4.7639125,
+            "max": 49.447351,
+            "p(90)": 8.189475000000005,
+            "p(95)": 10.33831155,
+            "avg": 5.748118553278693,
+            "min": 3.191818
+        },
+        "http_req_waiting": {
+            "p(95)": 60000.7341223,
+            "avg": 8355.388467717125,
+            "min": 1.50345,
+            "med": 6.936108,
+            "max": 60001.278305,
+            "p(90)": 60000.3602504
+        },
+        "latency_best_sellers": {
+            "p(90)": 60000.300082400005,
+            "p(95)": 60000.67432665,
+            "avg": 8715.159122209678,
+            "min": 3.131652,
+            "med": 5.783500500000001,
+            "max": 60000.838338
+        },
+        "latency_shopping_cart": {
+            "min": 5.282057,
+            "med": 9.928851,
+            "max": 60000.973562,
+            "p(90)": 27.50867280000008,
+            "p(95)": 60000.3472653,
+            "avg": 4892.656002877943
+        },
+        "latency_search": {
+            "avg": 4934.52603830137,
+            "min": 1.600566,
+            "med": 2.256924,
+            "max": 60000.657035,
+            "p(90)": 14.451128999999995,
+            "p(95)": 59999.9336504
+        },
+        "vus": {
+            "min": 1,
+            "max": 50,
+            "value": 1
+        },
+        "latency_buy_confirm": {
+            "avg": 60000.76784373736,
+            "min": 60000.148724,
+            "med": 60000.771493,
+            "max": 60001.294028,
+            "p(90)": 60001.1379026,
+            "p(95)": 60001.1672014
+        },
+        "http_req_connecting": {
+            "max": 0.443602,
+            "p(90)": 0.16628179999999998,
+            "p(95)": 0.23280389999999998,
+            "avg": 0.09983554740061146,
+            "min": 0,
+            "med": 0.10935
+        },
+        "http_req_sending": {
+            "avg": 0.036019042048929695,
+            "min": 0.007436,
+            "med": 0.034539,
+            "max": 0.185928,
+            "p(90)": 0.05980449999999999,
+            "p(95)": 0.07178809999999995
+        },
+        "checks": {
+            "passes": 1126,
+            "fails": 182,
+            "value": 0.8608562691131498
+        },
+        "iterations": {
+            "count": 961,
+            "rate": 2.2979388749468015
+        },
+        "http_req_duration": {
+            "med": 7.077782,
+            "max": 60001.294028,
+            "p(90)": 60000.3981295,
+            "p(95)": 60000.7860052,
+            "avg": 8355.568092649839,
+            "min": 1.600566,
+            "thresholds": {
+                "p(95)<3000": true
+            }
+        },
+        "http_req_receiving": {
+            "avg": 0.14360589067278287,
+            "min": 0,
+            "med": 0.098746,
+            "max": 8.677973,
+            "p(90)": 0.2630104999999999,
+            "p(95)": 0.32908119999999974
+        },
+        "vus_max": {
+            "min": 50,
+            "max": 50,
+            "value": 50
+        },
+        "http_req_duration{expected_response:true}": {
+            "p(95)": 19.55407375,
+            "avg": 7.964416963587926,
+            "min": 1.600566,
+            "med": 6.276676500000001,
+            "max": 485.402568,
+            "p(90)": 12.632377
+        },
+        "latency_product_detail": {
+            "p(90)": 14.066549400000001,
+            "p(95)": 60000.379422699996,
+            "avg": 4727.811915456693,
+            "min": 1.860807,
+            "med": 2.85849,
+            "max": 60000.967931
+        },
+        "data_received": {
+            "count": 19752611,
+            "rate": 47232.35452507993
+        }
+    }
+}

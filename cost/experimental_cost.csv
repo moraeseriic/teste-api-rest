@@ -1,0 +1,7 @@
+strategy,script_loc,script_time_min,monitoring_config_time_min,total_prep_min,notes
+E1,103,45,15,60,"Criacao do script de browsing + validacao inicial"
+E2,0,0,45,45,"Script herdado de E1. Configuracao do Prometheus + exporters + slow query log + correcao de bugs na stack"
+E3,192,30,0,30,"Adicao do fluxo de carrinho/buy request/buy confirm com extracao de SHOPPING_ID e C_ID do HTML"
+E4,0,0,0,0,"Script herdado de E3. Nenhum tempo adicional de configuracao"
+E5,206,15,0,15,"Adicao do endpoint order inquiry ao script de E3"
+E6,0,0,0,0,"Script herdado de E5. Nenhum tempo adicional de configuracao"

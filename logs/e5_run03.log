@@ -1,0 +1,1436 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: /home/luanevander/Documentos/api-test/tpcw-experiment/scripts/e5_ordering_basico.js
+        output: json (/home/luanevander/Documentos/api-test/tpcw-experiment/results/raw/e5/e5_run03.json)
+
+     scenarios: (100.00%) 1 scenario, 50 max VUs, 7m0s max duration (incl. graceful stop):
+              * default: Up to 50 looping VUs for 6m30s over 3 stages (gracefulRampDown: 30s, gracefulStop: 30s)
+
+time="2026-06-08T17:14:19-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_order_inquiry_servlet?RETURNING_FLAG=Y&UNAME=OG&PASSWD=og\": read tcp 127.0.0.1:49556->127.0.0.1:8080: read: connection reset by peer"
+time="2026-06-08T17:14:19-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_shopping_cart_interaction?ADD_FLAG=Y&I_ID=495\": read tcp 127.0.0.1:49560->127.0.0.1:8080: read: connection reset by peer"
+
+running (0m01.0s), 01/50 VUs, 1 complete and 0 interrupted iterations
+default   [   0% ] 01/50 VUs  0m01.0s/6m30.0s
+time="2026-06-08T17:14:20-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_product_detail_servlet?I_ID=407\": read tcp 127.0.0.1:49576->127.0.0.1:8080: read: connection reset by peer"
+
+running (0m02.0s), 02/50 VUs, 1 complete and 0 interrupted iterations
+default   [   1% ] 02/50 VUs  0m02.0s/6m30.0s
+
+running (0m03.0s), 03/50 VUs, 1 complete and 0 interrupted iterations
+default   [   1% ] 03/50 VUs  0m03.0s/6m30.0s
+
+running (0m04.0s), 04/50 VUs, 3 complete and 0 interrupted iterations
+default   [   1% ] 04/50 VUs  0m04.0s/6m30.0s
+
+running (0m05.0s), 05/50 VUs, 5 complete and 0 interrupted iterations
+default   [   1% ] 05/50 VUs  0m05.0s/6m30.0s
+
+running (0m06.0s), 05/50 VUs, 5 complete and 0 interrupted iterations
+default   [   2% ] 05/50 VUs  0m06.0s/6m30.0s
+
+running (0m07.0s), 06/50 VUs, 6 complete and 0 interrupted iterations
+default   [   2% ] 06/50 VUs  0m07.0s/6m30.0s
+
+running (0m08.0s), 07/50 VUs, 7 complete and 0 interrupted iterations
+default   [   2% ] 07/50 VUs  0m08.0s/6m30.0s
+
+running (0m09.0s), 08/50 VUs, 8 complete and 0 interrupted iterations
+default   [   2% ] 08/50 VUs  0m09.0s/6m30.0s
+
+running (0m10.0s), 09/50 VUs, 11 complete and 0 interrupted iterations
+default   [   3% ] 09/50 VUs  0m10.0s/6m30.0s
+
+running (0m11.0s), 09/50 VUs, 12 complete and 0 interrupted iterations
+default   [   3% ] 09/50 VUs  0m11.0s/6m30.0s
+
+running (0m12.0s), 10/50 VUs, 12 complete and 0 interrupted iterations
+default   [   3% ] 10/50 VUs  0m12.0s/6m30.0s
+
+running (0m13.0s), 11/50 VUs, 12 complete and 0 interrupted iterations
+default   [   3% ] 11/50 VUs  0m13.0s/6m30.0s
+
+running (0m14.0s), 12/50 VUs, 13 complete and 0 interrupted iterations
+default   [   4% ] 12/50 VUs  0m14.0s/6m30.0s
+
+running (0m15.0s), 13/50 VUs, 13 complete and 0 interrupted iterations
+default   [   4% ] 13/50 VUs  0m15.0s/6m30.0s
+
+running (0m16.0s), 14/50 VUs, 15 complete and 0 interrupted iterations
+default   [   4% ] 14/50 VUs  0m16.0s/6m30.0s
+
+running (0m17.0s), 14/50 VUs, 16 complete and 0 interrupted iterations
+default   [   4% ] 14/50 VUs  0m17.0s/6m30.0s
+
+running (0m18.0s), 15/50 VUs, 16 complete and 0 interrupted iterations
+default   [   5% ] 15/50 VUs  0m18.0s/6m30.0s
+
+running (0m19.0s), 16/50 VUs, 18 complete and 0 interrupted iterations
+default   [   5% ] 16/50 VUs  0m19.0s/6m30.0s
+
+running (0m20.0s), 17/50 VUs, 19 complete and 0 interrupted iterations
+default   [   5% ] 17/50 VUs  0m20.0s/6m30.0s
+
+running (0m21.0s), 18/50 VUs, 21 complete and 0 interrupted iterations
+default   [   5% ] 18/50 VUs  0m21.0s/6m30.0s
+
+running (0m22.0s), 18/50 VUs, 22 complete and 0 interrupted iterations
+default   [   6% ] 18/50 VUs  0m22.0s/6m30.0s
+
+running (0m23.0s), 19/50 VUs, 25 complete and 0 interrupted iterations
+default   [   6% ] 19/50 VUs  0m23.0s/6m30.0s
+
+running (0m24.0s), 20/50 VUs, 27 complete and 0 interrupted iterations
+default   [   6% ] 20/50 VUs  0m24.0s/6m30.0s
+
+running (0m25.0s), 21/50 VUs, 30 complete and 0 interrupted iterations
+default   [   6% ] 21/50 VUs  0m25.0s/6m30.0s
+
+running (0m26.0s), 22/50 VUs, 33 complete and 0 interrupted iterations
+default   [   7% ] 22/50 VUs  0m26.0s/6m30.0s
+
+running (0m27.0s), 23/50 VUs, 37 complete and 0 interrupted iterations
+default   [   7% ] 23/50 VUs  0m27.0s/6m30.0s
+
+running (0m28.0s), 23/50 VUs, 39 complete and 0 interrupted iterations
+default   [   7% ] 23/50 VUs  0m28.0s/6m30.0s
+
+running (0m29.0s), 24/50 VUs, 42 complete and 0 interrupted iterations
+default   [   7% ] 24/50 VUs  0m29.0s/6m30.0s
+
+running (0m30.0s), 25/50 VUs, 44 complete and 0 interrupted iterations
+default   [   8% ] 25/50 VUs  0m30.0s/6m30.0s
+
+running (0m31.0s), 26/50 VUs, 47 complete and 0 interrupted iterations
+default   [   8% ] 26/50 VUs  0m31.0s/6m30.0s
+
+running (0m32.0s), 27/50 VUs, 49 complete and 0 interrupted iterations
+default   [   8% ] 27/50 VUs  0m32.0s/6m30.0s
+
+running (0m33.0s), 27/50 VUs, 50 complete and 0 interrupted iterations
+default   [   8% ] 27/50 VUs  0m33.0s/6m30.0s
+
+running (0m34.0s), 28/50 VUs, 51 complete and 0 interrupted iterations
+default   [   9% ] 28/50 VUs  0m34.0s/6m30.0s
+
+running (0m35.0s), 29/50 VUs, 53 complete and 0 interrupted iterations
+default   [   9% ] 29/50 VUs  0m35.0s/6m30.0s
+
+running (0m36.0s), 30/50 VUs, 53 complete and 0 interrupted iterations
+default   [   9% ] 30/50 VUs  0m36.0s/6m30.0s
+
+running (0m37.0s), 31/50 VUs, 57 complete and 0 interrupted iterations
+default   [   9% ] 31/50 VUs  0m37.0s/6m30.0s
+
+running (0m38.0s), 32/50 VUs, 59 complete and 0 interrupted iterations
+default   [  10% ] 32/50 VUs  0m38.0s/6m30.0s
+
+running (0m39.0s), 32/50 VUs, 62 complete and 0 interrupted iterations
+default   [  10% ] 32/50 VUs  0m39.0s/6m30.0s
+
+running (0m40.0s), 33/50 VUs, 67 complete and 0 interrupted iterations
+default   [  10% ] 33/50 VUs  0m40.0s/6m30.0s
+
+running (0m41.0s), 34/50 VUs, 70 complete and 0 interrupted iterations
+default   [  11% ] 34/50 VUs  0m41.0s/6m30.0s
+
+running (0m42.0s), 35/50 VUs, 73 complete and 0 interrupted iterations
+default   [  11% ] 35/50 VUs  0m42.0s/6m30.0s
+
+running (0m43.0s), 36/50 VUs, 78 complete and 0 interrupted iterations
+default   [  11% ] 36/50 VUs  0m43.0s/6m30.0s
+
+running (0m44.0s), 36/50 VUs, 82 complete and 0 interrupted iterations
+default   [  11% ] 36/50 VUs  0m44.0s/6m30.0s
+
+running (0m45.0s), 37/50 VUs, 85 complete and 0 interrupted iterations
+default   [  12% ] 37/50 VUs  0m45.0s/6m30.0s
+
+running (0m46.0s), 38/50 VUs, 88 complete and 0 interrupted iterations
+default   [  12% ] 38/50 VUs  0m46.0s/6m30.0s
+
+running (0m47.0s), 39/50 VUs, 92 complete and 0 interrupted iterations
+default   [  12% ] 39/50 VUs  0m47.0s/6m30.0s
+
+running (0m48.0s), 40/50 VUs, 94 complete and 0 interrupted iterations
+default   [  12% ] 40/50 VUs  0m48.0s/6m30.0s
+
+running (0m49.0s), 41/50 VUs, 97 complete and 0 interrupted iterations
+default   [  13% ] 41/50 VUs  0m49.0s/6m30.0s
+
+running (0m50.0s), 41/50 VUs, 100 complete and 0 interrupted iterations
+default   [  13% ] 41/50 VUs  0m50.0s/6m30.0s
+
+running (0m51.0s), 42/50 VUs, 102 complete and 0 interrupted iterations
+default   [  13% ] 42/50 VUs  0m51.0s/6m30.0s
+
+running (0m52.0s), 43/50 VUs, 105 complete and 0 interrupted iterations
+default   [  13% ] 43/50 VUs  0m52.0s/6m30.0s
+
+running (0m53.0s), 44/50 VUs, 108 complete and 0 interrupted iterations
+default   [  14% ] 44/50 VUs  0m53.0s/6m30.0s
+
+running (0m54.0s), 45/50 VUs, 110 complete and 0 interrupted iterations
+default   [  14% ] 45/50 VUs  0m54.0s/6m30.0s
+
+running (0m55.0s), 45/50 VUs, 111 complete and 0 interrupted iterations
+default   [  14% ] 45/50 VUs  0m55.0s/6m30.0s
+
+running (0m56.0s), 46/50 VUs, 115 complete and 0 interrupted iterations
+default   [  14% ] 46/50 VUs  0m56.0s/6m30.0s
+
+running (0m57.0s), 47/50 VUs, 118 complete and 0 interrupted iterations
+default   [  15% ] 47/50 VUs  0m57.0s/6m30.0s
+
+running (0m58.0s), 48/50 VUs, 126 complete and 0 interrupted iterations
+default   [  15% ] 48/50 VUs  0m58.0s/6m30.0s
+
+running (0m59.0s), 49/50 VUs, 127 complete and 0 interrupted iterations
+default   [  15% ] 49/50 VUs  0m59.0s/6m30.0s
+
+running (1m00.0s), 49/50 VUs, 134 complete and 0 interrupted iterations
+default   [  15% ] 49/50 VUs  1m00.0s/6m30.0s
+
+running (1m01.0s), 50/50 VUs, 139 complete and 0 interrupted iterations
+default   [  16% ] 50/50 VUs  1m01.0s/6m30.0s
+
+running (1m02.0s), 50/50 VUs, 145 complete and 0 interrupted iterations
+default   [  16% ] 50/50 VUs  1m02.0s/6m30.0s
+
+running (1m03.0s), 50/50 VUs, 148 complete and 0 interrupted iterations
+default   [  16% ] 50/50 VUs  1m03.0s/6m30.0s
+time="2026-06-08T17:15:22-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=86&C_ID=3&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (1m04.0s), 50/50 VUs, 151 complete and 0 interrupted iterations
+default   [  16% ] 50/50 VUs  1m04.0s/6m30.0s
+
+running (1m05.0s), 50/50 VUs, 157 complete and 0 interrupted iterations
+default   [  17% ] 50/50 VUs  1m05.0s/6m30.0s
+
+running (1m06.0s), 50/50 VUs, 160 complete and 0 interrupted iterations
+default   [  17% ] 50/50 VUs  1m06.0s/6m30.0s
+time="2026-06-08T17:15:25-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=88&C_ID=4&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (1m07.0s), 50/50 VUs, 162 complete and 0 interrupted iterations
+default   [  17% ] 50/50 VUs  1m07.0s/6m30.0s
+
+running (1m08.0s), 50/50 VUs, 164 complete and 0 interrupted iterations
+default   [  17% ] 50/50 VUs  1m08.0s/6m30.0s
+
+running (1m09.0s), 50/50 VUs, 168 complete and 0 interrupted iterations
+default   [  18% ] 50/50 VUs  1m09.0s/6m30.0s
+
+running (1m10.0s), 50/50 VUs, 172 complete and 0 interrupted iterations
+default   [  18% ] 50/50 VUs  1m10.0s/6m30.0s
+
+running (1m11.0s), 50/50 VUs, 175 complete and 0 interrupted iterations
+default   [  18% ] 50/50 VUs  1m11.0s/6m30.0s
+
+running (1m12.0s), 50/50 VUs, 179 complete and 0 interrupted iterations
+default   [  18% ] 50/50 VUs  1m12.0s/6m30.0s
+
+running (1m13.0s), 50/50 VUs, 181 complete and 0 interrupted iterations
+default   [  19% ] 50/50 VUs  1m13.0s/6m30.0s
+
+running (1m14.0s), 50/50 VUs, 185 complete and 0 interrupted iterations
+default   [  19% ] 50/50 VUs  1m14.0s/6m30.0s
+
+running (1m15.0s), 50/50 VUs, 189 complete and 0 interrupted iterations
+default   [  19% ] 50/50 VUs  1m15.0s/6m30.0s
+
+running (1m16.0s), 50/50 VUs, 193 complete and 0 interrupted iterations
+default   [  19% ] 50/50 VUs  1m16.0s/6m30.0s
+
+running (1m17.0s), 50/50 VUs, 193 complete and 0 interrupted iterations
+default   [  20% ] 50/50 VUs  1m17.0s/6m30.0s
+
+running (1m18.0s), 50/50 VUs, 198 complete and 0 interrupted iterations
+default   [  20% ] 50/50 VUs  1m18.0s/6m30.0s
+time="2026-06-08T17:15:37-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=97&C_ID=2&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (1m19.0s), 50/50 VUs, 202 complete and 0 interrupted iterations
+default   [  20% ] 50/50 VUs  1m19.0s/6m30.0s
+
+running (1m20.0s), 50/50 VUs, 209 complete and 0 interrupted iterations
+default   [  21% ] 50/50 VUs  1m20.0s/6m30.0s
+
+running (1m21.0s), 50/50 VUs, 218 complete and 0 interrupted iterations
+default   [  21% ] 50/50 VUs  1m21.0s/6m30.0s
+
+running (1m22.0s), 50/50 VUs, 222 complete and 0 interrupted iterations
+default   [  21% ] 50/50 VUs  1m22.0s/6m30.0s
+
+running (1m23.0s), 50/50 VUs, 225 complete and 0 interrupted iterations
+default   [  21% ] 50/50 VUs  1m23.0s/6m30.0s
+
+running (1m24.0s), 50/50 VUs, 229 complete and 0 interrupted iterations
+default   [  22% ] 50/50 VUs  1m24.0s/6m30.0s
+
+running (1m25.0s), 50/50 VUs, 233 complete and 0 interrupted iterations
+default   [  22% ] 50/50 VUs  1m25.0s/6m30.0s
+time="2026-06-08T17:15:44-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=105&C_ID=18&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (1m26.0s), 50/50 VUs, 236 complete and 0 interrupted iterations
+default   [  22% ] 50/50 VUs  1m26.0s/6m30.0s
+
+running (1m27.0s), 50/50 VUs, 240 complete and 0 interrupted iterations
+default   [  22% ] 50/50 VUs  1m27.0s/6m30.0s
+
+running (1m28.0s), 50/50 VUs, 242 complete and 0 interrupted iterations
+default   [  23% ] 50/50 VUs  1m28.0s/6m30.0s
+time="2026-06-08T17:15:47-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=114&C_ID=5&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (1m29.0s), 50/50 VUs, 247 complete and 0 interrupted iterations
+default   [  23% ] 50/50 VUs  1m29.0s/6m30.0s
+time="2026-06-08T17:15:48-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=115&C_ID=12&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (1m30.0s), 50/50 VUs, 251 complete and 0 interrupted iterations
+default   [  23% ] 50/50 VUs  1m30.0s/6m30.0s
+
+running (1m31.0s), 50/50 VUs, 256 complete and 0 interrupted iterations
+default   [  23% ] 50/50 VUs  1m31.0s/6m30.0s
+time="2026-06-08T17:15:50-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=117&C_ID=27&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (1m32.0s), 50/50 VUs, 259 complete and 0 interrupted iterations
+default   [  24% ] 50/50 VUs  1m32.0s/6m30.0s
+
+running (1m33.0s), 50/50 VUs, 264 complete and 0 interrupted iterations
+default   [  24% ] 50/50 VUs  1m33.0s/6m30.0s
+
+running (1m34.0s), 50/50 VUs, 266 complete and 0 interrupted iterations
+default   [  24% ] 50/50 VUs  1m34.0s/6m30.0s
+time="2026-06-08T17:15:53-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=120&C_ID=16&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (1m35.0s), 50/50 VUs, 269 complete and 0 interrupted iterations
+default   [  24% ] 50/50 VUs  1m35.0s/6m30.0s
+time="2026-06-08T17:15:54-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=122&C_ID=30&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (1m36.0s), 50/50 VUs, 272 complete and 0 interrupted iterations
+default   [  25% ] 50/50 VUs  1m36.0s/6m30.0s
+time="2026-06-08T17:15:55-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=123&C_ID=28&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (1m37.0s), 50/50 VUs, 277 complete and 0 interrupted iterations
+default   [  25% ] 50/50 VUs  1m37.0s/6m30.0s
+
+running (1m38.0s), 50/50 VUs, 284 complete and 0 interrupted iterations
+default   [  25% ] 50/50 VUs  1m38.0s/6m30.0s
+
+running (1m39.0s), 50/50 VUs, 288 complete and 0 interrupted iterations
+default   [  25% ] 50/50 VUs  1m39.0s/6m30.0s
+
+running (1m40.0s), 50/50 VUs, 290 complete and 0 interrupted iterations
+default   [  26% ] 50/50 VUs  1m40.0s/6m30.0s
+time="2026-06-08T17:15:59-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=130&C_ID=15&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (1m41.0s), 50/50 VUs, 291 complete and 0 interrupted iterations
+default   [  26% ] 50/50 VUs  1m41.0s/6m30.0s
+
+running (1m42.0s), 50/50 VUs, 293 complete and 0 interrupted iterations
+default   [  26% ] 50/50 VUs  1m42.0s/6m30.0s
+time="2026-06-08T17:16:01-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=136&C_ID=17&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+time="2026-06-08T17:16:01-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=137&C_ID=22&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (1m43.0s), 50/50 VUs, 295 complete and 0 interrupted iterations
+default   [  26% ] 50/50 VUs  1m43.0s/6m30.0s
+time="2026-06-08T17:16:02-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=138&C_ID=31&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (1m44.0s), 50/50 VUs, 298 complete and 0 interrupted iterations
+default   [  27% ] 50/50 VUs  1m44.0s/6m30.0s
+
+running (1m45.0s), 50/50 VUs, 301 complete and 0 interrupted iterations
+default   [  27% ] 50/50 VUs  1m45.0s/6m30.0s
+
+running (1m46.0s), 50/50 VUs, 304 complete and 0 interrupted iterations
+default   [  27% ] 50/50 VUs  1m46.0s/6m30.0s
+
+running (1m47.0s), 50/50 VUs, 305 complete and 0 interrupted iterations
+default   [  27% ] 50/50 VUs  1m47.0s/6m30.0s
+
+running (1m48.0s), 50/50 VUs, 307 complete and 0 interrupted iterations
+default   [  28% ] 50/50 VUs  1m48.0s/6m30.0s
+
+running (1m49.0s), 50/50 VUs, 313 complete and 0 interrupted iterations
+default   [  28% ] 50/50 VUs  1m49.0s/6m30.0s
+
+running (1m50.0s), 50/50 VUs, 315 complete and 0 interrupted iterations
+default   [  28% ] 50/50 VUs  1m50.0s/6m30.0s
+
+running (1m51.0s), 50/50 VUs, 316 complete and 0 interrupted iterations
+default   [  28% ] 50/50 VUs  1m51.0s/6m30.0s
+time="2026-06-08T17:16:10-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=154&C_ID=23&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+time="2026-06-08T17:16:10-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=155&C_ID=49&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (1m52.0s), 50/50 VUs, 317 complete and 0 interrupted iterations
+default   [  29% ] 50/50 VUs  1m52.0s/6m30.0s
+time="2026-06-08T17:16:11-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=157&C_ID=29&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (1m53.0s), 50/50 VUs, 321 complete and 0 interrupted iterations
+default   [  29% ] 50/50 VUs  1m53.0s/6m30.0s
+
+running (1m54.0s), 50/50 VUs, 323 complete and 0 interrupted iterations
+default   [  29% ] 50/50 VUs  1m54.0s/6m30.0s
+
+running (1m55.0s), 50/50 VUs, 327 complete and 0 interrupted iterations
+default   [  29% ] 50/50 VUs  1m55.0s/6m30.0s
+
+running (1m56.0s), 50/50 VUs, 329 complete and 0 interrupted iterations
+default   [  30% ] 50/50 VUs  1m56.0s/6m30.0s
+time="2026-06-08T17:16:15-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=164&C_ID=36&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (1m57.0s), 50/50 VUs, 330 complete and 0 interrupted iterations
+default   [  30% ] 50/50 VUs  1m57.0s/6m30.0s
+time="2026-06-08T17:16:16-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=165&C_ID=46&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (1m58.0s), 50/50 VUs, 331 complete and 0 interrupted iterations
+default   [  30% ] 50/50 VUs  1m58.0s/6m30.0s
+
+running (1m59.0s), 50/50 VUs, 333 complete and 0 interrupted iterations
+default   [  31% ] 50/50 VUs  1m59.0s/6m30.0s
+
+running (2m00.0s), 50/50 VUs, 338 complete and 0 interrupted iterations
+default   [  31% ] 50/50 VUs  2m00.0s/6m30.0s
+time="2026-06-08T17:16:19-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=173&C_ID=43&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+time="2026-06-08T17:16:19-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=174&C_ID=6&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (2m01.0s), 50/50 VUs, 339 complete and 0 interrupted iterations
+default   [  31% ] 50/50 VUs  2m01.0s/6m30.0s
+time="2026-06-08T17:16:20-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=176&C_ID=37&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (2m02.0s), 50/50 VUs, 341 complete and 0 interrupted iterations
+default   [  31% ] 50/50 VUs  2m02.0s/6m30.0s
+
+running (2m03.0s), 50/50 VUs, 346 complete and 0 interrupted iterations
+default   [  32% ] 50/50 VUs  2m03.0s/6m30.0s
+
+running (2m04.0s), 50/50 VUs, 351 complete and 0 interrupted iterations
+default   [  32% ] 50/50 VUs  2m04.0s/6m30.0s
+
+running (2m05.0s), 50/50 VUs, 356 complete and 0 interrupted iterations
+default   [  32% ] 50/50 VUs  2m05.0s/6m30.0s
+time="2026-06-08T17:16:24-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=183&C_ID=11&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (2m06.0s), 50/50 VUs, 362 complete and 0 interrupted iterations
+default   [  32% ] 50/50 VUs  2m06.0s/6m30.0s
+time="2026-06-08T17:16:25-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=184&C_ID=10&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (2m07.0s), 50/50 VUs, 368 complete and 0 interrupted iterations
+default   [  33% ] 50/50 VUs  2m07.0s/6m30.0s
+
+running (2m08.0s), 50/50 VUs, 372 complete and 0 interrupted iterations
+default   [  33% ] 50/50 VUs  2m08.0s/6m30.0s
+time="2026-06-08T17:16:27-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=188&C_ID=45&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (2m09.0s), 50/50 VUs, 378 complete and 0 interrupted iterations
+default   [  33% ] 50/50 VUs  2m09.0s/6m30.0s
+
+running (2m10.0s), 50/50 VUs, 381 complete and 0 interrupted iterations
+default   [  33% ] 50/50 VUs  2m10.0s/6m30.0s
+
+running (2m11.0s), 50/50 VUs, 384 complete and 0 interrupted iterations
+default   [  34% ] 50/50 VUs  2m11.0s/6m30.0s
+
+running (2m12.0s), 50/50 VUs, 388 complete and 0 interrupted iterations
+default   [  34% ] 50/50 VUs  2m12.0s/6m30.0s
+
+running (2m13.0s), 50/50 VUs, 390 complete and 0 interrupted iterations
+default   [  34% ] 50/50 VUs  2m13.0s/6m30.0s
+
+running (2m14.0s), 50/50 VUs, 391 complete and 0 interrupted iterations
+default   [  34% ] 50/50 VUs  2m14.0s/6m30.0s
+
+running (2m15.0s), 50/50 VUs, 396 complete and 0 interrupted iterations
+default   [  35% ] 50/50 VUs  2m15.0s/6m30.0s
+
+running (2m16.0s), 50/50 VUs, 400 complete and 0 interrupted iterations
+default   [  35% ] 50/50 VUs  2m16.0s/6m30.0s
+
+running (2m17.0s), 50/50 VUs, 404 complete and 0 interrupted iterations
+default   [  35% ] 50/50 VUs  2m17.0s/6m30.0s
+time="2026-06-08T17:16:36-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=201&C_ID=19&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+time="2026-06-08T17:16:36-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=202&C_ID=1&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (2m18.0s), 50/50 VUs, 410 complete and 0 interrupted iterations
+default   [  35% ] 50/50 VUs  2m18.0s/6m30.0s
+
+running (2m19.0s), 50/50 VUs, 412 complete and 0 interrupted iterations
+default   [  36% ] 50/50 VUs  2m19.0s/6m30.0s
+time="2026-06-08T17:16:38-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=205&C_ID=34&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+time="2026-06-08T17:16:38-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=209&C_ID=13&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (2m20.0s), 50/50 VUs, 415 complete and 0 interrupted iterations
+default   [  36% ] 50/50 VUs  2m20.0s/6m30.0s
+time="2026-06-08T17:16:39-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=210&C_ID=3&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+time="2026-06-08T17:16:39-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=214&C_ID=24&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (2m21.0s), 50/50 VUs, 416 complete and 0 interrupted iterations
+default   [  36% ] 50/50 VUs  2m21.0s/6m30.0s
+
+running (2m22.0s), 50/50 VUs, 417 complete and 0 interrupted iterations
+default   [  36% ] 50/50 VUs  2m22.0s/6m30.0s
+
+running (2m23.0s), 50/50 VUs, 421 complete and 0 interrupted iterations
+default   [  37% ] 50/50 VUs  2m23.0s/6m30.0s
+
+running (2m24.0s), 50/50 VUs, 423 complete and 0 interrupted iterations
+default   [  37% ] 50/50 VUs  2m24.0s/6m30.0s
+
+running (2m25.0s), 50/50 VUs, 424 complete and 0 interrupted iterations
+default   [  37% ] 50/50 VUs  2m25.0s/6m30.0s
+time="2026-06-08T17:16:44-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=224&C_ID=39&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (2m26.0s), 50/50 VUs, 427 complete and 0 interrupted iterations
+default   [  37% ] 50/50 VUs  2m26.0s/6m30.0s
+time="2026-06-08T17:16:45-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=227&C_ID=4&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (2m27.0s), 50/50 VUs, 431 complete and 0 interrupted iterations
+default   [  38% ] 50/50 VUs  2m27.0s/6m30.0s
+
+running (2m28.0s), 50/50 VUs, 434 complete and 0 interrupted iterations
+default   [  38% ] 50/50 VUs  2m28.0s/6m30.0s
+
+running (2m29.0s), 50/50 VUs, 436 complete and 0 interrupted iterations
+default   [  38% ] 50/50 VUs  2m29.0s/6m30.0s
+
+running (2m30.0s), 50/50 VUs, 439 complete and 0 interrupted iterations
+default   [  38% ] 50/50 VUs  2m30.0s/6m30.0s
+
+running (2m31.0s), 50/50 VUs, 444 complete and 0 interrupted iterations
+default   [  39% ] 50/50 VUs  2m31.0s/6m30.0s
+time="2026-06-08T17:16:50-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=238&C_ID=50&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (2m32.0s), 50/50 VUs, 447 complete and 0 interrupted iterations
+default   [  39% ] 50/50 VUs  2m32.0s/6m30.0s
+time="2026-06-08T17:16:51-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=240&C_ID=41&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (2m33.0s), 50/50 VUs, 452 complete and 0 interrupted iterations
+default   [  39% ] 50/50 VUs  2m33.0s/6m30.0s
+time="2026-06-08T17:16:52-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=243&C_ID=27&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (2m34.0s), 50/50 VUs, 454 complete and 0 interrupted iterations
+default   [  39% ] 50/50 VUs  2m34.0s/6m30.0s
+
+running (2m35.0s), 50/50 VUs, 456 complete and 0 interrupted iterations
+default   [  40% ] 50/50 VUs  2m35.0s/6m30.0s
+time="2026-06-08T17:16:54-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=247&C_ID=20&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (2m36.0s), 50/50 VUs, 465 complete and 0 interrupted iterations
+default   [  40% ] 50/50 VUs  2m36.0s/6m30.0s
+
+running (2m37.0s), 50/50 VUs, 469 complete and 0 interrupted iterations
+default   [  40% ] 50/50 VUs  2m37.0s/6m30.0s
+time="2026-06-08T17:16:56-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=253&C_ID=21&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (2m38.0s), 50/50 VUs, 473 complete and 0 interrupted iterations
+default   [  41% ] 50/50 VUs  2m38.0s/6m30.0s
+
+running (2m39.0s), 50/50 VUs, 479 complete and 0 interrupted iterations
+default   [  41% ] 50/50 VUs  2m39.0s/6m30.0s
+
+running (2m40.0s), 50/50 VUs, 482 complete and 0 interrupted iterations
+default   [  41% ] 50/50 VUs  2m40.0s/6m30.0s
+time="2026-06-08T17:16:59-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=259&C_ID=47&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (2m41.0s), 50/50 VUs, 486 complete and 0 interrupted iterations
+default   [  41% ] 50/50 VUs  2m41.0s/6m30.0s
+time="2026-06-08T17:17:00-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=260&C_ID=7&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (2m42.0s), 50/50 VUs, 488 complete and 0 interrupted iterations
+default   [  42% ] 50/50 VUs  2m42.0s/6m30.0s
+time="2026-06-08T17:17:02-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=262&C_ID=18&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (2m43.0s), 50/50 VUs, 491 complete and 0 interrupted iterations
+default   [  42% ] 50/50 VUs  2m43.0s/6m30.0s
+
+running (2m44.0s), 50/50 VUs, 492 complete and 0 interrupted iterations
+default   [  42% ] 50/50 VUs  2m44.0s/6m30.0s
+time="2026-06-08T17:17:03-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=265&C_ID=2&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+time="2026-06-08T17:17:03-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=267&C_ID=42&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (2m45.0s), 50/50 VUs, 495 complete and 0 interrupted iterations
+default   [  42% ] 50/50 VUs  2m45.0s/6m30.0s
+
+running (2m46.0s), 50/50 VUs, 499 complete and 0 interrupted iterations
+default   [  43% ] 50/50 VUs  2m46.0s/6m30.0s
+
+running (2m47.0s), 50/50 VUs, 500 complete and 0 interrupted iterations
+default   [  43% ] 50/50 VUs  2m47.0s/6m30.0s
+
+running (2m48.0s), 50/50 VUs, 505 complete and 0 interrupted iterations
+default   [  43% ] 50/50 VUs  2m48.0s/6m30.0s
+time="2026-06-08T17:17:07-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=271&C_ID=44&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+time="2026-06-08T17:17:07-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=272&C_ID=22&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (2m49.0s), 50/50 VUs, 509 complete and 0 interrupted iterations
+default   [  43% ] 50/50 VUs  2m49.0s/6m30.0s
+
+running (2m50.0s), 50/50 VUs, 517 complete and 0 interrupted iterations
+default   [  44% ] 50/50 VUs  2m50.0s/6m30.0s
+
+running (2m51.0s), 50/50 VUs, 522 complete and 0 interrupted iterations
+default   [  44% ] 50/50 VUs  2m51.0s/6m30.0s
+
+running (2m52.0s), 50/50 VUs, 528 complete and 0 interrupted iterations
+default   [  44% ] 50/50 VUs  2m52.0s/6m30.0s
+
+running (2m53.0s), 50/50 VUs, 529 complete and 0 interrupted iterations
+default   [  44% ] 50/50 VUs  2m53.0s/6m30.0s
+
+running (2m54.0s), 50/50 VUs, 534 complete and 0 interrupted iterations
+default   [  45% ] 50/50 VUs  2m54.0s/6m30.0s
+
+running (2m55.0s), 50/50 VUs, 539 complete and 0 interrupted iterations
+default   [  45% ] 50/50 VUs  2m55.0s/6m30.0s
+time="2026-06-08T17:17:14-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=283&C_ID=17&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (2m56.0s), 50/50 VUs, 541 complete and 0 interrupted iterations
+default   [  45% ] 50/50 VUs  2m56.0s/6m30.0s
+
+running (2m57.0s), 50/50 VUs, 542 complete and 0 interrupted iterations
+default   [  45% ] 50/50 VUs  2m57.0s/6m30.0s
+
+running (2m58.0s), 50/50 VUs, 547 complete and 0 interrupted iterations
+default   [  46% ] 50/50 VUs  2m58.0s/6m30.0s
+
+running (2m59.0s), 50/50 VUs, 550 complete and 0 interrupted iterations
+default   [  46% ] 50/50 VUs  2m59.0s/6m30.0s
+time="2026-06-08T17:17:18-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=286&C_ID=15&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+time="2026-06-08T17:17:18-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=287&C_ID=49&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+time="2026-06-08T17:17:19-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=288&C_ID=46&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (3m00.0s), 50/50 VUs, 553 complete and 0 interrupted iterations
+default   [  46% ] 50/50 VUs  3m00.0s/6m30.0s
+
+running (3m01.0s), 50/50 VUs, 557 complete and 0 interrupted iterations
+default   [  46% ] 50/50 VUs  3m01.0s/6m30.0s
+
+running (3m02.0s), 50/50 VUs, 563 complete and 0 interrupted iterations
+default   [  47% ] 50/50 VUs  3m02.0s/6m30.0s
+time="2026-06-08T17:17:21-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=292&C_ID=35&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (3m03.0s), 50/50 VUs, 566 complete and 0 interrupted iterations
+default   [  47% ] 50/50 VUs  3m03.0s/6m30.0s
+
+running (3m04.0s), 50/50 VUs, 569 complete and 0 interrupted iterations
+default   [  47% ] 50/50 VUs  3m04.0s/6m30.0s
+
+running (3m05.0s), 50/50 VUs, 574 complete and 0 interrupted iterations
+default   [  47% ] 50/50 VUs  3m05.0s/6m30.0s
+time="2026-06-08T17:17:24-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=300&C_ID=40&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (3m06.0s), 50/50 VUs, 578 complete and 0 interrupted iterations
+default   [  48% ] 50/50 VUs  3m06.0s/6m30.0s
+
+running (3m07.0s), 50/50 VUs, 582 complete and 0 interrupted iterations
+default   [  48% ] 50/50 VUs  3m07.0s/6m30.0s
+
+running (3m08.0s), 50/50 VUs, 583 complete and 0 interrupted iterations
+default   [  48% ] 50/50 VUs  3m08.0s/6m30.0s
+
+running (3m09.0s), 50/50 VUs, 585 complete and 0 interrupted iterations
+default   [  48% ] 50/50 VUs  3m09.0s/6m30.0s
+
+running (3m10.0s), 50/50 VUs, 586 complete and 0 interrupted iterations
+default   [  49% ] 50/50 VUs  3m10.0s/6m30.0s
+time="2026-06-08T17:17:29-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=311&C_ID=29&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (3m11.0s), 50/50 VUs, 588 complete and 0 interrupted iterations
+default   [  49% ] 50/50 VUs  3m11.0s/6m30.0s
+time="2026-06-08T17:17:30-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=312&C_ID=16&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (3m12.0s), 50/50 VUs, 593 complete and 0 interrupted iterations
+default   [  49% ] 50/50 VUs  3m12.0s/6m30.0s
+
+running (3m13.0s), 50/50 VUs, 593 complete and 0 interrupted iterations
+default   [  49% ] 50/50 VUs  3m13.0s/6m30.0s
+
+running (3m14.0s), 50/50 VUs, 596 complete and 0 interrupted iterations
+default   [  50% ] 50/50 VUs  3m14.0s/6m30.0s
+time="2026-06-08T17:17:33-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=315&C_ID=25&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+time="2026-06-08T17:17:33-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=316&C_ID=14&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (3m15.0s), 50/50 VUs, 600 complete and 0 interrupted iterations
+default   [  50% ] 50/50 VUs  3m15.0s/6m30.0s
+
+running (3m16.0s), 50/50 VUs, 604 complete and 0 interrupted iterations
+default   [  50% ] 50/50 VUs  3m16.0s/6m30.0s
+
+running (3m17.0s), 50/50 VUs, 605 complete and 0 interrupted iterations
+default   [  51% ] 50/50 VUs  3m17.0s/6m30.0s
+
+running (3m18.0s), 50/50 VUs, 607 complete and 0 interrupted iterations
+default   [  51% ] 50/50 VUs  3m18.0s/6m30.0s
+
+running (3m19.0s), 50/50 VUs, 608 complete and 0 interrupted iterations
+default   [  51% ] 50/50 VUs  3m19.0s/6m30.0s
+
+running (3m20.0s), 50/50 VUs, 610 complete and 0 interrupted iterations
+default   [  51% ] 50/50 VUs  3m20.0s/6m30.0s
+
+running (3m21.0s), 50/50 VUs, 613 complete and 0 interrupted iterations
+default   [  52% ] 50/50 VUs  3m21.0s/6m30.0s
+
+running (3m22.0s), 50/50 VUs, 614 complete and 0 interrupted iterations
+default   [  52% ] 50/50 VUs  3m22.0s/6m30.0s
+time="2026-06-08T17:17:41-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=327&C_ID=43&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (3m23.0s), 50/50 VUs, 616 complete and 0 interrupted iterations
+default   [  52% ] 50/50 VUs  3m23.0s/6m30.0s
+
+running (3m24.0s), 50/50 VUs, 618 complete and 0 interrupted iterations
+default   [  52% ] 50/50 VUs  3m24.0s/6m30.0s
+
+running (3m25.0s), 50/50 VUs, 620 complete and 0 interrupted iterations
+default   [  53% ] 50/50 VUs  3m25.0s/6m30.0s
+
+running (3m26.0s), 50/50 VUs, 620 complete and 0 interrupted iterations
+default   [  53% ] 50/50 VUs  3m26.0s/6m30.0s
+time="2026-06-08T17:17:45-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=335&C_ID=8&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (3m27.0s), 50/50 VUs, 622 complete and 0 interrupted iterations
+default   [  53% ] 50/50 VUs  3m27.0s/6m30.0s
+time="2026-06-08T17:17:46-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=336&C_ID=12&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (3m28.0s), 50/50 VUs, 625 complete and 0 interrupted iterations
+default   [  53% ] 50/50 VUs  3m28.0s/6m30.0s
+
+running (3m29.0s), 50/50 VUs, 631 complete and 0 interrupted iterations
+default   [  54% ] 50/50 VUs  3m29.0s/6m30.0s
+
+running (3m30.0s), 50/50 VUs, 635 complete and 0 interrupted iterations
+default   [  54% ] 50/50 VUs  3m30.0s/6m30.0s
+time="2026-06-08T17:17:49-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=338&C_ID=24&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (3m31.0s), 50/50 VUs, 641 complete and 0 interrupted iterations
+default   [  54% ] 50/50 VUs  3m31.0s/6m30.0s
+time="2026-06-08T17:17:50-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=341&C_ID=19&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (3m32.0s), 50/50 VUs, 643 complete and 0 interrupted iterations
+default   [  54% ] 50/50 VUs  3m32.0s/6m30.0s
+time="2026-06-08T17:17:51-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=342&C_ID=1&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (3m33.0s), 50/50 VUs, 645 complete and 0 interrupted iterations
+default   [  55% ] 50/50 VUs  3m33.0s/6m30.0s
+
+running (3m34.0s), 50/50 VUs, 646 complete and 0 interrupted iterations
+default   [  55% ] 50/50 VUs  3m34.0s/6m30.0s
+
+running (3m35.0s), 50/50 VUs, 650 complete and 0 interrupted iterations
+default   [  55% ] 50/50 VUs  3m35.0s/6m30.0s
+time="2026-06-08T17:17:54-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=350&C_ID=27&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+time="2026-06-08T17:17:54-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=351&C_ID=9&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (3m36.0s), 50/50 VUs, 653 complete and 0 interrupted iterations
+default   [  55% ] 50/50 VUs  3m36.0s/6m30.0s
+
+running (3m37.0s), 50/50 VUs, 656 complete and 0 interrupted iterations
+default   [  56% ] 50/50 VUs  3m37.0s/6m30.0s
+
+running (3m38.0s), 50/50 VUs, 658 complete and 0 interrupted iterations
+default   [  56% ] 50/50 VUs  3m38.0s/6m30.0s
+
+running (3m39.0s), 50/50 VUs, 662 complete and 0 interrupted iterations
+default   [  56% ] 50/50 VUs  3m39.0s/6m30.0s
+
+running (3m40.0s), 50/50 VUs, 665 complete and 0 interrupted iterations
+default   [  56% ] 50/50 VUs  3m40.0s/6m30.0s
+time="2026-06-08T17:17:59-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=363&C_ID=32&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (3m41.0s), 50/50 VUs, 668 complete and 0 interrupted iterations
+default   [  57% ] 50/50 VUs  3m41.0s/6m30.0s
+
+running (3m42.0s), 50/50 VUs, 671 complete and 0 interrupted iterations
+default   [  57% ] 50/50 VUs  3m42.0s/6m30.0s
+
+running (3m43.0s), 50/50 VUs, 676 complete and 0 interrupted iterations
+default   [  57% ] 50/50 VUs  3m43.0s/6m30.0s
+
+running (3m44.0s), 50/50 VUs, 677 complete and 0 interrupted iterations
+default   [  57% ] 50/50 VUs  3m44.0s/6m30.0s
+
+running (3m45.0s), 50/50 VUs, 679 complete and 0 interrupted iterations
+default   [  58% ] 50/50 VUs  3m45.0s/6m30.0s
+time="2026-06-08T17:18:04-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=368&C_ID=41&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (3m46.0s), 50/50 VUs, 681 complete and 0 interrupted iterations
+default   [  58% ] 50/50 VUs  3m46.0s/6m30.0s
+time="2026-06-08T17:18:05-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=369&C_ID=45&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (3m47.0s), 50/50 VUs, 682 complete and 0 interrupted iterations
+default   [  58% ] 50/50 VUs  3m47.0s/6m30.0s
+time="2026-06-08T17:18:06-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=370&C_ID=42&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (3m48.0s), 50/50 VUs, 686 complete and 0 interrupted iterations
+default   [  58% ] 50/50 VUs  3m48.0s/6m30.0s
+time="2026-06-08T17:18:07-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=373&C_ID=30&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+time="2026-06-08T17:18:07-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=374&C_ID=39&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (3m49.0s), 50/50 VUs, 691 complete and 0 interrupted iterations
+default   [  59% ] 50/50 VUs  3m49.0s/6m30.0s
+
+running (3m50.0s), 50/50 VUs, 695 complete and 0 interrupted iterations
+default   [  59% ] 50/50 VUs  3m50.0s/6m30.0s
+time="2026-06-08T17:18:09-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=375&C_ID=34&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+time="2026-06-08T17:18:09-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=378&C_ID=28&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (3m51.0s), 50/50 VUs, 697 complete and 0 interrupted iterations
+default   [  59% ] 50/50 VUs  3m51.0s/6m30.0s
+
+running (3m52.0s), 50/50 VUs, 701 complete and 0 interrupted iterations
+default   [  59% ] 50/50 VUs  3m52.0s/6m30.0s
+
+running (3m53.0s), 50/50 VUs, 705 complete and 0 interrupted iterations
+default   [  60% ] 50/50 VUs  3m53.0s/6m30.0s
+time="2026-06-08T17:18:12-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=386&C_ID=5&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (3m54.0s), 50/50 VUs, 711 complete and 0 interrupted iterations
+default   [  60% ] 50/50 VUs  3m54.0s/6m30.0s
+
+running (3m55.0s), 50/50 VUs, 716 complete and 0 interrupted iterations
+default   [  60% ] 50/50 VUs  3m55.0s/6m30.0s
+
+running (3m56.0s), 50/50 VUs, 718 complete and 0 interrupted iterations
+default   [  61% ] 50/50 VUs  3m56.0s/6m30.0s
+
+running (3m57.0s), 50/50 VUs, 721 complete and 0 interrupted iterations
+default   [  61% ] 50/50 VUs  3m57.0s/6m30.0s
+time="2026-06-08T17:18:16-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=394&C_ID=23&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (3m58.0s), 50/50 VUs, 725 complete and 0 interrupted iterations
+default   [  61% ] 50/50 VUs  3m58.0s/6m30.0s
+
+running (3m59.0s), 50/50 VUs, 727 complete and 0 interrupted iterations
+default   [  61% ] 50/50 VUs  3m59.0s/6m30.0s
+time="2026-06-08T17:18:18-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=399&C_ID=2&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (4m00.0s), 50/50 VUs, 728 complete and 0 interrupted iterations
+default   [  62% ] 50/50 VUs  4m00.0s/6m30.0s
+time="2026-06-08T17:18:20-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=403&C_ID=15&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (4m01.0s), 50/50 VUs, 732 complete and 0 interrupted iterations
+default   [  62% ] 50/50 VUs  4m01.0s/6m30.0s
+time="2026-06-08T17:18:20-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=405&C_ID=21&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (4m02.0s), 50/50 VUs, 735 complete and 0 interrupted iterations
+default   [  62% ] 50/50 VUs  4m02.0s/6m30.0s
+
+running (4m03.0s), 50/50 VUs, 737 complete and 0 interrupted iterations
+default   [  62% ] 50/50 VUs  4m03.0s/6m30.0s
+
+running (4m04.0s), 50/50 VUs, 738 complete and 0 interrupted iterations
+default   [  63% ] 50/50 VUs  4m04.0s/6m30.0s
+time="2026-06-08T17:18:23-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=413&C_ID=49&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+time="2026-06-08T17:18:23-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=414&C_ID=31&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (4m05.0s), 50/50 VUs, 746 complete and 0 interrupted iterations
+default   [  63% ] 50/50 VUs  4m05.0s/6m30.0s
+
+running (4m06.0s), 50/50 VUs, 748 complete and 0 interrupted iterations
+default   [  63% ] 50/50 VUs  4m06.0s/6m30.0s
+time="2026-06-08T17:18:25-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=415&C_ID=47&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (4m07.0s), 50/50 VUs, 755 complete and 0 interrupted iterations
+default   [  63% ] 50/50 VUs  4m07.0s/6m30.0s
+
+running (4m08.0s), 50/50 VUs, 761 complete and 0 interrupted iterations
+default   [  64% ] 50/50 VUs  4m08.0s/6m30.0s
+
+running (4m09.0s), 50/50 VUs, 766 complete and 0 interrupted iterations
+default   [  64% ] 50/50 VUs  4m09.0s/6m30.0s
+
+running (4m10.0s), 50/50 VUs, 769 complete and 0 interrupted iterations
+default   [  64% ] 50/50 VUs  4m10.0s/6m30.0s
+
+running (4m11.0s), 50/50 VUs, 772 complete and 0 interrupted iterations
+default   [  64% ] 50/50 VUs  4m11.0s/6m30.0s
+time="2026-06-08T17:18:30-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=420&C_ID=20&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (4m12.0s), 50/50 VUs, 777 complete and 0 interrupted iterations
+default   [  65% ] 50/50 VUs  4m12.0s/6m30.0s
+
+running (4m13.0s), 50/50 VUs, 779 complete and 0 interrupted iterations
+default   [  65% ] 50/50 VUs  4m13.0s/6m30.0s
+
+running (4m14.0s), 50/50 VUs, 784 complete and 0 interrupted iterations
+default   [  65% ] 50/50 VUs  4m14.0s/6m30.0s
+time="2026-06-08T17:18:33-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=421&C_ID=10&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+time="2026-06-08T17:18:33-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=422&C_ID=50&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+time="2026-06-08T17:18:33-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=423&C_ID=22&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (4m15.0s), 50/50 VUs, 786 complete and 0 interrupted iterations
+default   [  65% ] 50/50 VUs  4m15.0s/6m30.0s
+time="2026-06-08T17:18:34-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=424&C_ID=25&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+time="2026-06-08T17:18:34-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=425&C_ID=29&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (4m16.0s), 50/50 VUs, 789 complete and 0 interrupted iterations
+default   [  66% ] 50/50 VUs  4m16.0s/6m30.0s
+
+running (4m17.0s), 50/50 VUs, 794 complete and 0 interrupted iterations
+default   [  66% ] 50/50 VUs  4m17.0s/6m30.0s
+time="2026-06-08T17:18:36-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=426&C_ID=4&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (4m18.0s), 50/50 VUs, 798 complete and 0 interrupted iterations
+default   [  66% ] 50/50 VUs  4m18.0s/6m30.0s
+
+running (4m19.0s), 50/50 VUs, 800 complete and 0 interrupted iterations
+default   [  66% ] 50/50 VUs  4m19.0s/6m30.0s
+
+running (4m20.0s), 50/50 VUs, 808 complete and 0 interrupted iterations
+default   [  67% ] 50/50 VUs  4m20.0s/6m30.0s
+
+running (4m21.0s), 50/50 VUs, 812 complete and 0 interrupted iterations
+default   [  67% ] 50/50 VUs  4m21.0s/6m30.0s
+time="2026-06-08T17:18:40-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=429&C_ID=7&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (4m22.0s), 50/50 VUs, 818 complete and 0 interrupted iterations
+default   [  67% ] 50/50 VUs  4m22.0s/6m30.0s
+time="2026-06-08T17:18:41-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=430&C_ID=38&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (4m23.0s), 50/50 VUs, 823 complete and 0 interrupted iterations
+default   [  67% ] 50/50 VUs  4m23.0s/6m30.0s
+
+running (4m24.0s), 50/50 VUs, 827 complete and 0 interrupted iterations
+default   [  68% ] 50/50 VUs  4m24.0s/6m30.0s
+
+running (4m25.0s), 50/50 VUs, 831 complete and 0 interrupted iterations
+default   [  68% ] 50/50 VUs  4m25.0s/6m30.0s
+
+running (4m26.0s), 50/50 VUs, 833 complete and 0 interrupted iterations
+default   [  68% ] 50/50 VUs  4m26.0s/6m30.0s
+
+running (4m27.0s), 50/50 VUs, 840 complete and 0 interrupted iterations
+default   [  68% ] 50/50 VUs  4m27.0s/6m30.0s
+
+running (4m28.0s), 50/50 VUs, 843 complete and 0 interrupted iterations
+default   [  69% ] 50/50 VUs  4m28.0s/6m30.0s
+time="2026-06-08T17:18:47-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=434&C_ID=14&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (4m29.0s), 50/50 VUs, 849 complete and 0 interrupted iterations
+default   [  69% ] 50/50 VUs  4m29.0s/6m30.0s
+
+running (4m30.0s), 50/50 VUs, 854 complete and 0 interrupted iterations
+default   [  69% ] 50/50 VUs  4m30.0s/6m30.0s
+time="2026-06-08T17:18:49-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=439&C_ID=35&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+time="2026-06-08T17:18:49-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=440&C_ID=17&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (4m31.0s), 50/50 VUs, 860 complete and 0 interrupted iterations
+default   [  69% ] 50/50 VUs  4m31.0s/6m30.0s
+
+running (4m32.0s), 50/50 VUs, 871 complete and 0 interrupted iterations
+default   [  70% ] 50/50 VUs  4m32.0s/6m30.0s
+
+running (4m33.0s), 50/50 VUs, 878 complete and 0 interrupted iterations
+default   [  70% ] 50/50 VUs  4m33.0s/6m30.0s
+
+running (4m34.0s), 50/50 VUs, 882 complete and 0 interrupted iterations
+default   [  70% ] 50/50 VUs  4m34.0s/6m30.0s
+
+running (4m35.0s), 50/50 VUs, 886 complete and 0 interrupted iterations
+default   [  71% ] 50/50 VUs  4m35.0s/6m30.0s
+
+running (4m36.0s), 50/50 VUs, 891 complete and 0 interrupted iterations
+default   [  71% ] 50/50 VUs  4m36.0s/6m30.0s
+time="2026-06-08T17:18:55-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=444&C_ID=1&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+time="2026-06-08T17:18:55-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=445&C_ID=9&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (4m37.0s), 50/50 VUs, 900 complete and 0 interrupted iterations
+default   [  71% ] 50/50 VUs  4m37.0s/6m30.0s
+
+running (4m38.0s), 50/50 VUs, 906 complete and 0 interrupted iterations
+default   [  71% ] 50/50 VUs  4m38.0s/6m30.0s
+
+running (4m39.0s), 50/50 VUs, 911 complete and 0 interrupted iterations
+default   [  72% ] 50/50 VUs  4m39.0s/6m30.0s
+
+running (4m40.0s), 50/50 VUs, 916 complete and 0 interrupted iterations
+default   [  72% ] 50/50 VUs  4m40.0s/6m30.0s
+
+running (4m41.0s), 50/50 VUs, 922 complete and 0 interrupted iterations
+default   [  72% ] 50/50 VUs  4m41.0s/6m30.0s
+
+running (4m42.0s), 50/50 VUs, 926 complete and 0 interrupted iterations
+default   [  72% ] 50/50 VUs  4m42.0s/6m30.0s
+time="2026-06-08T17:19:01-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=456&C_ID=11&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (4m43.0s), 50/50 VUs, 933 complete and 0 interrupted iterations
+default   [  73% ] 50/50 VUs  4m43.0s/6m30.0s
+time="2026-06-08T17:19:02-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=458&C_ID=6&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (4m44.0s), 50/50 VUs, 939 complete and 0 interrupted iterations
+default   [  73% ] 50/50 VUs  4m44.0s/6m30.0s
+
+running (4m45.0s), 50/50 VUs, 950 complete and 0 interrupted iterations
+default   [  73% ] 50/50 VUs  4m45.0s/6m30.0s
+
+running (4m46.0s), 50/50 VUs, 957 complete and 0 interrupted iterations
+default   [  73% ] 50/50 VUs  4m46.0s/6m30.0s
+
+running (4m47.0s), 50/50 VUs, 963 complete and 0 interrupted iterations
+default   [  74% ] 50/50 VUs  4m47.0s/6m30.0s
+
+running (4m48.0s), 50/50 VUs, 970 complete and 0 interrupted iterations
+default   [  74% ] 50/50 VUs  4m48.0s/6m30.0s
+
+running (4m49.0s), 50/50 VUs, 975 complete and 0 interrupted iterations
+default   [  74% ] 50/50 VUs  4m49.0s/6m30.0s
+
+running (4m50.0s), 50/50 VUs, 982 complete and 0 interrupted iterations
+default   [  74% ] 50/50 VUs  4m50.0s/6m30.0s
+
+running (4m51.0s), 50/50 VUs, 990 complete and 0 interrupted iterations
+default   [  75% ] 50/50 VUs  4m51.0s/6m30.0s
+
+running (4m52.0s), 50/50 VUs, 998 complete and 0 interrupted iterations
+default   [  75% ] 50/50 VUs  4m52.0s/6m30.0s
+time="2026-06-08T17:19:11-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=476&C_ID=33&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (4m53.0s), 50/50 VUs, 1008 complete and 0 interrupted iterations
+default   [  75% ] 50/50 VUs  4m53.0s/6m30.0s
+time="2026-06-08T17:19:12-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=479&C_ID=3&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (4m54.0s), 50/50 VUs, 1015 complete and 0 interrupted iterations
+default   [  75% ] 50/50 VUs  4m54.0s/6m30.0s
+
+running (4m55.0s), 50/50 VUs, 1026 complete and 0 interrupted iterations
+default   [  76% ] 50/50 VUs  4m55.0s/6m30.0s
+time="2026-06-08T17:19:15-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=484&C_ID=24&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (4m56.0s), 50/50 VUs, 1037 complete and 0 interrupted iterations
+default   [  76% ] 50/50 VUs  4m56.0s/6m30.0s
+
+running (4m57.0s), 50/50 VUs, 1048 complete and 0 interrupted iterations
+default   [  76% ] 50/50 VUs  4m57.0s/6m30.0s
+
+running (4m58.0s), 50/50 VUs, 1055 complete and 0 interrupted iterations
+default   [  76% ] 50/50 VUs  4m58.0s/6m30.0s
+time="2026-06-08T17:19:17-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=486&C_ID=45&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (4m59.0s), 50/50 VUs, 1058 complete and 0 interrupted iterations
+default   [  77% ] 50/50 VUs  4m59.0s/6m30.0s
+
+running (5m00.0s), 50/50 VUs, 1067 complete and 0 interrupted iterations
+default   [  77% ] 50/50 VUs  5m00.0s/6m30.0s
+
+running (5m01.0s), 50/50 VUs, 1074 complete and 0 interrupted iterations
+default   [  77% ] 50/50 VUs  5m01.0s/6m30.0s
+
+running (5m02.0s), 50/50 VUs, 1079 complete and 0 interrupted iterations
+default   [  77% ] 50/50 VUs  5m02.0s/6m30.0s
+
+running (5m03.0s), 50/50 VUs, 1083 complete and 0 interrupted iterations
+default   [  78% ] 50/50 VUs  5m03.0s/6m30.0s
+
+running (5m04.0s), 50/50 VUs, 1096 complete and 0 interrupted iterations
+default   [  78% ] 50/50 VUs  5m04.0s/6m30.0s
+time="2026-06-08T17:19:23-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=491&C_ID=40&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (5m05.0s), 50/50 VUs, 1101 complete and 0 interrupted iterations
+default   [  78% ] 50/50 VUs  5m05.0s/6m30.0s
+
+running (5m06.0s), 50/50 VUs, 1108 complete and 0 interrupted iterations
+default   [  78% ] 50/50 VUs  5m06.0s/6m30.0s
+time="2026-06-08T17:19:25-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:8080/tpcw/TPCW_buy_confirm_servlet?SHOPPING_ID=492&C_ID=30&CC_TYPE=Visa&CC_NUMBER=4111111111111111&CC_NAME=Test+User&CC_EXPIRY=12/01/2028&SHIPPING=AIR\": request timeout"
+
+running (5m07.0s), 50/50 VUs, 1119 complete and 0 interrupted iterations
+default   [  79% ] 50/50 VUs  5m07.0s/6m30.0s
+
+running (5m08.0s), 50/50 VUs, 1124 complete and 0 interrupted iterations
+default   [  79% ] 50/50 VUs  5m08.0s/6m30.0s
+
+running (5m09.0s), 50/50 VUs, 1133 complete and 0 interrupted iterations
+default   [  79% ] 50/50 VUs  5m09.0s/6m30.0s
+
+running (5m10.0s), 50/50 VUs, 1137 complete and 0 interrupted iterations
+default   [  79% ] 50/50 VUs  5m10.0s/6m30.0s
+
+running (5m11.0s), 50/50 VUs, 1145 complete and 0 interrupted iterations
+default   [  80% ] 50/50 VUs  5m11.0s/6m30.0s
+
+running (5m12.0s), 50/50 VUs, 1151 complete and 0 interrupted iterations
+default   [  80% ] 50/50 VUs  5m12.0s/6m30.0s
+
+running (5m13.0s), 50/50 VUs, 1155 complete and 0 interrupted iterations
+default   [  80% ] 50/50 VUs  5m13.0s/6m30.0s
+
+running (5m14.0s), 50/50 VUs, 1167 complete and 0 interrupted iterations
+default   [  81% ] 50/50 VUs  5m14.0s/6m30.0s
+
+running (5m15.0s), 50/50 VUs, 1179 complete and 0 interrupted iterations
+default   [  81% ] 50/50 VUs  5m15.0s/6m30.0s
+
+running (5m16.0s), 50/50 VUs, 1184 complete and 0 interrupted iterations
+default   [  81% ] 50/50 VUs  5m16.0s/6m30.0s
+
+running (5m17.0s), 50/50 VUs, 1196 complete and 0 interrupted iterations
+default   [  81% ] 50/50 VUs  5m17.0s/6m30.0s
+
+running (5m18.0s), 50/50 VUs, 1203 complete and 0 interrupted iterations
+default   [  82% ] 50/50 VUs  5m18.0s/6m30.0s
+
+running (5m19.0s), 50/50 VUs, 1208 complete and 0 interrupted iterations
+default   [  82% ] 50/50 VUs  5m19.0s/6m30.0s
+
+running (5m20.0s), 50/50 VUs, 1214 complete and 0 interrupted iterations
+default   [  82% ] 50/50 VUs  5m20.0s/6m30.0s
+
+running (5m21.0s), 50/50 VUs, 1219 complete and 0 interrupted iterations
+default   [  82% ] 50/50 VUs  5m21.0s/6m30.0s
+
+running (5m22.0s), 50/50 VUs, 1226 complete and 0 interrupted iterations
+default   [  83% ] 50/50 VUs  5m22.0s/6m30.0s
+
+running (5m23.0s), 50/50 VUs, 1237 complete and 0 interrupted iterations
+default   [  83% ] 50/50 VUs  5m23.0s/6m30.0s
+
+running (5m24.0s), 50/50 VUs, 1241 complete and 0 interrupted iterations
+default   [  83% ] 50/50 VUs  5m24.0s/6m30.0s
+
+running (5m25.0s), 50/50 VUs, 1244 complete and 0 interrupted iterations
+default   [  83% ] 50/50 VUs  5m25.0s/6m30.0s
+
+running (5m26.0s), 50/50 VUs, 1252 complete and 0 interrupted iterations
+default   [  84% ] 50/50 VUs  5m26.0s/6m30.0s
+
+running (5m27.0s), 50/50 VUs, 1262 complete and 0 interrupted iterations
+default   [  84% ] 50/50 VUs  5m27.0s/6m30.0s
+
+running (5m28.0s), 50/50 VUs, 1271 complete and 0 interrupted iterations
+default   [  84% ] 50/50 VUs  5m28.0s/6m30.0s
+
+running (5m29.0s), 50/50 VUs, 1276 complete and 0 interrupted iterations
+default   [  84% ] 50/50 VUs  5m29.0s/6m30.0s
+
+running (5m30.0s), 50/50 VUs, 1280 complete and 0 interrupted iterations
+default   [  85% ] 50/50 VUs  5m30.0s/6m30.0s
+
+running (5m31.0s), 50/50 VUs, 1286 complete and 0 interrupted iterations
+default   [  85% ] 50/50 VUs  5m31.0s/6m30.0s
+
+running (5m32.0s), 50/50 VUs, 1299 complete and 0 interrupted iterations
+default   [  85% ] 50/50 VUs  5m32.0s/6m30.0s
+
+running (5m33.0s), 50/50 VUs, 1302 complete and 0 interrupted iterations
+default   [  85% ] 50/50 VUs  5m33.0s/6m30.0s
+
+running (5m34.0s), 50/50 VUs, 1310 complete and 0 interrupted iterations
+default   [  86% ] 50/50 VUs  5m34.0s/6m30.0s
+
+running (5m35.0s), 50/50 VUs, 1315 complete and 0 interrupted iterations
+default   [  86% ] 50/50 VUs  5m35.0s/6m30.0s
+
+running (5m36.0s), 50/50 VUs, 1322 complete and 0 interrupted iterations
+default   [  86% ] 50/50 VUs  5m36.0s/6m30.0s
+
+running (5m37.0s), 50/50 VUs, 1330 complete and 0 interrupted iterations
+default   [  86% ] 50/50 VUs  5m37.0s/6m30.0s
+
+running (5m38.0s), 50/50 VUs, 1342 complete and 0 interrupted iterations
+default   [  87% ] 50/50 VUs  5m38.0s/6m30.0s
+
+running (5m39.0s), 50/50 VUs, 1346 complete and 0 interrupted iterations
+default   [  87% ] 50/50 VUs  5m39.0s/6m30.0s
+
+running (5m40.0s), 50/50 VUs, 1349 complete and 0 interrupted iterations
+default   [  87% ] 50/50 VUs  5m40.0s/6m30.0s
+
+running (5m41.0s), 50/50 VUs, 1357 complete and 0 interrupted iterations
+default   [  87% ] 50/50 VUs  5m41.0s/6m30.0s
+
+running (5m42.0s), 50/50 VUs, 1366 complete and 0 interrupted iterations
+default   [  88% ] 50/50 VUs  5m42.0s/6m30.0s
+
+running (5m43.0s), 50/50 VUs, 1378 complete and 0 interrupted iterations
+default   [  88% ] 50/50 VUs  5m43.0s/6m30.0s
+
+running (5m44.0s), 50/50 VUs, 1387 complete and 0 interrupted iterations
+default   [  88% ] 50/50 VUs  5m44.0s/6m30.0s
+
+running (5m45.0s), 50/50 VUs, 1393 complete and 0 interrupted iterations
+default   [  88% ] 50/50 VUs  5m45.0s/6m30.0s
+
+running (5m46.0s), 50/50 VUs, 1401 complete and 0 interrupted iterations
+default   [  89% ] 50/50 VUs  5m46.0s/6m30.0s
+
+running (5m47.0s), 50/50 VUs, 1410 complete and 0 interrupted iterations
+default   [  89% ] 50/50 VUs  5m47.0s/6m30.0s
+
+running (5m48.0s), 50/50 VUs, 1417 complete and 0 interrupted iterations
+default   [  89% ] 50/50 VUs  5m48.0s/6m30.0s
+
+running (5m49.0s), 50/50 VUs, 1424 complete and 0 interrupted iterations
+default   [  89% ] 50/50 VUs  5m49.0s/6m30.0s
+
+running (5m50.0s), 50/50 VUs, 1429 complete and 0 interrupted iterations
+default   [  90% ] 50/50 VUs  5m50.0s/6m30.0s
+
+running (5m51.0s), 50/50 VUs, 1434 complete and 0 interrupted iterations
+default   [  90% ] 50/50 VUs  5m51.0s/6m30.0s
+
+running (5m52.0s), 50/50 VUs, 1443 complete and 0 interrupted iterations
+default   [  90% ] 50/50 VUs  5m52.0s/6m30.0s
+
+running (5m53.0s), 50/50 VUs, 1450 complete and 0 interrupted iterations
+default   [  91% ] 50/50 VUs  5m53.0s/6m30.0s
+
+running (5m54.0s), 50/50 VUs, 1459 complete and 0 interrupted iterations
+default   [  91% ] 50/50 VUs  5m54.0s/6m30.0s
+
+running (5m55.0s), 50/50 VUs, 1468 complete and 0 interrupted iterations
+default   [  91% ] 50/50 VUs  5m55.0s/6m30.0s
+
+running (5m56.0s), 50/50 VUs, 1472 complete and 0 interrupted iterations
+default   [  91% ] 50/50 VUs  5m56.0s/6m30.0s
+
+running (5m57.0s), 50/50 VUs, 1479 complete and 0 interrupted iterations
+default   [  92% ] 50/50 VUs  5m57.0s/6m30.0s
+
+running (5m58.0s), 50/50 VUs, 1485 complete and 0 interrupted iterations
+default   [  92% ] 50/50 VUs  5m58.0s/6m30.0s
+
+running (5m59.0s), 50/50 VUs, 1497 complete and 0 interrupted iterations
+default   [  92% ] 50/50 VUs  5m59.0s/6m30.0s
+
+running (6m00.0s), 50/50 VUs, 1503 complete and 0 interrupted iterations
+default   [  92% ] 50/50 VUs  6m00.0s/6m30.0s
+
+running (6m01.0s), 50/50 VUs, 1511 complete and 0 interrupted iterations
+default   [  93% ] 50/50 VUs  6m01.0s/6m30.0s
+
+running (6m02.0s), 50/50 VUs, 1515 complete and 0 interrupted iterations
+default   [  93% ] 50/50 VUs  6m02.0s/6m30.0s
+
+running (6m03.0s), 49/50 VUs, 1520 complete and 0 interrupted iterations
+default   [  93% ] 49/50 VUs  6m03.0s/6m30.0s
+
+running (6m04.0s), 49/50 VUs, 1528 complete and 0 interrupted iterations
+default   [  93% ] 49/50 VUs  6m04.0s/6m30.0s
+
+running (6m05.0s), 46/50 VUs, 1542 complete and 0 interrupted iterations
+default   [  94% ] 46/50 VUs  6m05.0s/6m30.0s
+
+running (6m06.0s), 46/50 VUs, 1551 complete and 0 interrupted iterations
+default   [  94% ] 46/50 VUs  6m06.0s/6m30.0s
+
+running (6m07.0s), 46/50 VUs, 1563 complete and 0 interrupted iterations
+default   [  94% ] 46/50 VUs  6m07.0s/6m30.0s
+
+running (6m08.0s), 45/50 VUs, 1568 complete and 0 interrupted iterations
+default   [  94% ] 45/50 VUs  6m08.0s/6m30.0s
+
+running (6m09.0s), 44/50 VUs, 1573 complete and 0 interrupted iterations
+default   [  95% ] 44/50 VUs  6m09.0s/6m30.0s
+
+running (6m10.0s), 42/50 VUs, 1583 complete and 0 interrupted iterations
+default   [  95% ] 42/50 VUs  6m10.0s/6m30.0s
+
+running (6m11.0s), 41/50 VUs, 1589 complete and 0 interrupted iterations
+default   [  95% ] 41/50 VUs  6m11.0s/6m30.0s
+
+running (6m12.0s), 40/50 VUs, 1595 complete and 0 interrupted iterations
+default   [  95% ] 40/50 VUs  6m12.0s/6m30.0s
+
+running (6m13.0s), 40/50 VUs, 1600 complete and 0 interrupted iterations
+default   [  96% ] 40/50 VUs  6m13.0s/6m30.0s
+
+running (6m14.0s), 37/50 VUs, 1608 complete and 0 interrupted iterations
+default   [  96% ] 37/50 VUs  6m14.0s/6m30.0s
+
+running (6m15.0s), 33/50 VUs, 1618 complete and 0 interrupted iterations
+default   [  96% ] 33/50 VUs  6m15.0s/6m30.0s
+
+running (6m16.0s), 33/50 VUs, 1621 complete and 0 interrupted iterations
+default   [  96% ] 33/50 VUs  6m16.0s/6m30.0s
+
+running (6m17.0s), 33/50 VUs, 1622 complete and 0 interrupted iterations
+default   [  97% ] 33/50 VUs  6m17.0s/6m30.0s
+
+running (6m18.0s), 33/50 VUs, 1623 complete and 0 interrupted iterations
+default   [  97% ] 33/50 VUs  6m18.0s/6m30.0s
+
+running (6m19.0s), 31/50 VUs, 1627 complete and 0 interrupted iterations
+default   [  97% ] 31/50 VUs  6m19.0s/6m30.0s
+
+running (6m20.0s), 30/50 VUs, 1632 complete and 0 interrupted iterations
+default   [  97% ] 30/50 VUs  6m20.0s/6m30.0s
+
+running (6m21.0s), 28/50 VUs, 1636 complete and 0 interrupted iterations
+default   [  98% ] 28/50 VUs  6m21.0s/6m30.0s
+
+running (6m22.0s), 26/50 VUs, 1640 complete and 0 interrupted iterations
+default   [  98% ] 26/50 VUs  6m22.0s/6m30.0s
+
+running (6m23.0s), 23/50 VUs, 1645 complete and 0 interrupted iterations
+default   [  98% ] 23/50 VUs  6m23.0s/6m30.0s
+
+running (6m24.0s), 23/50 VUs, 1646 complete and 0 interrupted iterations
+default   [  98% ] 23/50 VUs  6m24.0s/6m30.0s
+
+running (6m25.0s), 20/50 VUs, 1651 complete and 0 interrupted iterations
+default   [  99% ] 20/50 VUs  6m25.0s/6m30.0s
+
+running (6m26.0s), 19/50 VUs, 1654 complete and 0 interrupted iterations
+default   [  99% ] 19/50 VUs  6m26.0s/6m30.0s
+
+running (6m27.0s), 17/50 VUs, 1656 complete and 0 interrupted iterations
+default   [  99% ] 17/50 VUs  6m27.0s/6m30.0s
+
+running (6m28.0s), 15/50 VUs, 1659 complete and 0 interrupted iterations
+default   [  99% ] 15/50 VUs  6m28.0s/6m30.0s
+
+running (6m29.0s), 15/50 VUs, 1659 complete and 0 interrupted iterations
+default   [ 100% ] 15/50 VUs  6m29.0s/6m30.0s
+
+running (6m30.0s), 13/50 VUs, 1662 complete and 0 interrupted iterations
+default   [ 100% ] 13/50 VUs  6m30.0s/6m30.0s
+
+running (6m31.0s), 12/50 VUs, 1663 complete and 0 interrupted iterations
+default ↓ [ 100% ] 13/50 VUs  6m30s
+
+running (6m32.0s), 12/50 VUs, 1663 complete and 0 interrupted iterations
+default ↓ [ 100% ] 13/50 VUs  6m30s
+
+running (6m33.0s), 11/50 VUs, 1664 complete and 0 interrupted iterations
+default ↓ [ 100% ] 13/50 VUs  6m30s
+
+running (6m34.0s), 11/50 VUs, 1664 complete and 0 interrupted iterations
+default ↓ [ 100% ] 13/50 VUs  6m30s
+
+running (6m35.0s), 08/50 VUs, 1667 complete and 0 interrupted iterations
+default ↓ [ 100% ] 13/50 VUs  6m30s
+
+running (6m36.0s), 08/50 VUs, 1667 complete and 0 interrupted iterations
+default ↓ [ 100% ] 13/50 VUs  6m30s
+
+running (6m37.0s), 06/50 VUs, 1669 complete and 0 interrupted iterations
+default ↓ [ 100% ] 13/50 VUs  6m30s
+
+running (6m38.0s), 04/50 VUs, 1671 complete and 0 interrupted iterations
+default ↓ [ 100% ] 13/50 VUs  6m30s
+
+running (6m39.0s), 04/50 VUs, 1671 complete and 0 interrupted iterations
+default ↓ [ 100% ] 13/50 VUs  6m30s
+
+running (6m40.0s), 04/50 VUs, 1671 complete and 0 interrupted iterations
+default ↓ [ 100% ] 13/50 VUs  6m30s
+
+running (6m41.0s), 04/50 VUs, 1671 complete and 0 interrupted iterations
+default ↓ [ 100% ] 13/50 VUs  6m30s
+
+running (6m42.0s), 03/50 VUs, 1672 complete and 0 interrupted iterations
+default ↓ [ 100% ] 13/50 VUs  6m30s
+
+running (6m43.0s), 03/50 VUs, 1672 complete and 0 interrupted iterations
+default ↓ [ 100% ] 13/50 VUs  6m30s
+
+running (6m44.0s), 02/50 VUs, 1672 complete and 1 interrupted iterations
+default ↓ [ 100% ] 13/50 VUs  6m30s
+
+running (6m45.0s), 02/50 VUs, 1672 complete and 1 interrupted iterations
+default ↓ [ 100% ] 13/50 VUs  6m30s
+
+running (6m46.0s), 02/50 VUs, 1672 complete and 1 interrupted iterations
+default ↓ [ 100% ] 13/50 VUs  6m30s
+
+running (6m47.0s), 02/50 VUs, 1672 complete and 1 interrupted iterations
+default ↓ [ 100% ] 13/50 VUs  6m30s
+
+running (6m48.0s), 02/50 VUs, 1672 complete and 1 interrupted iterations
+default ↓ [ 100% ] 13/50 VUs  6m30s
+
+running (6m49.0s), 02/50 VUs, 1672 complete and 1 interrupted iterations
+default ↓ [ 100% ] 13/50 VUs  6m30s
+
+running (6m50.0s), 01/50 VUs, 1672 complete and 2 interrupted iterations
+default ↓ [ 100% ] 13/50 VUs  6m30s
+
+running (6m51.0s), 01/50 VUs, 1672 complete and 2 interrupted iterations
+default ↓ [ 100% ] 13/50 VUs  6m30s
+
+running (6m52.0s), 01/50 VUs, 1672 complete and 2 interrupted iterations
+default ↓ [ 100% ] 13/50 VUs  6m30s
+
+running (6m53.0s), 01/50 VUs, 1672 complete and 2 interrupted iterations
+default ↓ [ 100% ] 13/50 VUs  6m30s
+
+running (6m54.0s), 01/50 VUs, 1672 complete and 2 interrupted iterations
+default ↓ [ 100% ] 13/50 VUs  6m30s
+
+running (6m55.0s), 01/50 VUs, 1672 complete and 2 interrupted iterations
+default ↓ [ 100% ] 13/50 VUs  6m30s
+
+running (6m56.0s), 01/50 VUs, 1672 complete and 2 interrupted iterations
+default ↓ [ 100% ] 13/50 VUs  6m30s
+
+
+  █ THRESHOLDS 
+
+    errors
+    ✗ 'rate<0.1' rate=44.10%
+
+    http_req_duration
+    ✗ 'p(95)<3000' p(95)=30.15s
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 2011   4.834006/s
+    checks_succeeded...: 55.89% 1124 out of 2011
+    checks_failed......: 44.10% 887 out of 2011
+
+    ✗ order inquiry 200
+      ↳  99% — ✓ 202 / ✗ 1
+    ✗ cart 200
+      ↳  47% — ✓ 408 / ✗ 457
+    ✗ product detail 200
+      ↳  48% — ✓ 84 / ✗ 89
+    ✓ buy request 200
+    ✗ best sellers 200
+      ↳  43% — ✓ 28 / ✗ 36
+    ✗ search 200
+      ↳  37% — ✓ 32 / ✗ 53
+    ✗ new products 200
+      ↳  43% — ✓ 43 / ✗ 56
+    ✗ home 200
+      ↳  49% — ✓ 92 / ✗ 94
+    ✗ buy confirm ok
+      ↳  0% — ✓ 0 / ✗ 101
+
+    CUSTOM
+    errors.........................: 44.10% 887 out of 2011
+    latency_best_sellers...........: avg=5.140691     min=1.269838     med=2.038413     max=32.04887   p(90)=10.162193   p(95)=20.682847   
+    latency_buy_confirm............: avg=60000.672355 min=60000.079853 med=60000.685197 max=60001.1867 p(90)=60001.11544 p(95)=60001.165605
+    latency_buy_request............: avg=5.980195     min=3.397523     med=5.156105     max=29.648315  p(90)=8.648104    p(95)=10.173722   
+    latency_home...................: avg=3.127009     min=1.303346     med=2.351479     max=16.646831  p(90)=3.668758    p(95)=11.022287   
+    latency_new_products...........: avg=4.707327     min=0.964936     med=1.999019     max=25.25212   p(90)=9.218907    p(95)=13.769023   
+    latency_order_inquiry..........: avg=1.625888     min=0.935356     med=1.546        max=7.976465   p(90)=1.893613    p(95)=2.180848    
+    latency_product_detail.........: avg=3.429234     min=0.999132     med=2.380973     max=18.427425  p(90)=4.849965    p(95)=14.095746   
+    latency_search.................: avg=2.80034      min=1.296606     med=1.858675     max=16.238854  p(90)=2.940651    p(95)=11.690331   
+    latency_shopping_cart..........: avg=6.807958     min=1.137592     med=2.255325     max=319.176606 p(90)=12.177544   p(95)=20.592963   
+
+    HTTP
+    http_req_duration..............: avg=3.01s        min=935.35µs     med=2.54ms       max=1m0s       p(90)=14.64ms     p(95)=30.15s      
+      { expected_response:true }...: avg=7.52ms       min=967.98µs     med=5.86ms       max=319.17ms   p(90)=13.41ms     p(95)=19.55ms     
+    http_req_failed................: 44.10% 887 out of 2011
+    http_reqs......................: 2011   4.834006/s
+
+    EXECUTION
+    iteration_duration.............: avg=10.51s       min=501.84ms     med=5.39s        max=1m30s      p(90)=20.78s      p(95)=1m1s        
+    iterations.....................: 1673   4.021528/s
+    vus............................: 1      min=1           max=50
+    vus_max........................: 50     min=50          max=50
+
+    NETWORK
+    data_received..................: 19 MB  46 kB/s
+    data_sent......................: 263 kB 632 B/s
+
+
+
+
+running (6m56.0s), 00/50 VUs, 1673 complete and 2 interrupted iterations
+default ✓ [ 100% ] 00/50 VUs  6m30s
+time="2026-06-08T17:21:15-03:00" level=error msg="thresholds on metrics 'errors, http_req_duration' have been crossed"
